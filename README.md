@@ -2,7 +2,7 @@
 Li Ryoyan : 150181484
 
 ## How to Run：
-### DON'T RUN PART1.IPYNB. USE PART2.IPYNB INSTEAD
+### DON'T RUN PART1.IPYNB and PART2.IPYNB. USE FULL PROJECT.IPYNB INSTEAD
   1. Open source_file.ipynb in Google Colab or Jupyter Notebook.
   2. Make sure the dataset files are placed in the correct directory.
   3. Run the notebook cells in order to reproduce the experiments and results.
@@ -14,6 +14,16 @@ To run part 2, you need to run these cells before runing part 2 at least:
 - split data into train, val and test sets
 - setup part for baselines in part 1
 - evaluation metrics (named as evaluate_model)
+
+## Before you run full project source file:
+The file also include all codes for part 1 and 2. I still keep them for historical version.
+Strongly recommend for run whole full project file. If you dont want do so, here are the parts you need to run:
+- cells to find paths, include open datasets
+- split data into train, val and test sets
+- setup part for baselines in part 1
+- evaluation metrics (named as evaluate_model)
+- def prepare_als_data() cell
+If there are any run error happen, strongly suggest to run ALL CELLS!
 
 ## Enviroment:
  - Python 3.x
