@@ -1,0 +1,33 @@
+Review of group presentation and report:
+
+GROUP 23: 
+methodological soundness: 4/5
+Explain the method of part 3 and the reason to choose them clearly, but didn't explain part 1 and 2 deeply.  
+depth of analysis: 4/5
+Explain deeply the result, and how accuracy changed with different method and parameters.
+solution quality: 4/5
+Provide self understanding of results, and can't explain question based on the result. Didn't provide deep solution how to improve the models, but provide understanding of it.
+communication: 3.5/5
+The third group member was not on presentation, but rest two did good job.
+
+
+GROUP 2:
+methodological soundness: 4/5
+Explain first the findings from previous parts, and move deeper for part 3. Explain also the reason to choose EASE top 100 with MMR, and the main idea clearly. 
+depth of analysis: 4/5
+Very good. They visualize numerical result, which shows clearly, and also explain the result.
+solution quality: 3.5/5
+Provide their understanding of results, but didn't go deep how to improve the models.
+communication: 4/5
+Presentation went smoothly and successfully, but a little bit too long. Others was great.
+
+
+GROUP 16:
+methodological soundness: 5/5
+Explain the model pretty deep, and also provide the mathematical view of them.
+depth of analysis: 5/5
+Analyse how model performance changes across different hyperparameter settings and methods, and explain the possible reasons for these differences. Clearly visualize the results and conduct an intergroup evaluation to compare model performance across different groups.
+solution quality: 5/5
+Provide viable solutions, and also reason to do so.
+communication: 4/5
+A little bit long for the presentation.
